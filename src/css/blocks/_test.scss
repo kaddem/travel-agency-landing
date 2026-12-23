@@ -1,0 +1,32 @@
+.test {
+  color: #203D63;
+  z-index: z("popup");
+
+  @media #{$mob-modern} {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+.test-2 {
+  color: #203D63;
+
+  @media #{$mob-modern} {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  @media #{$tablet} {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+.test-3 {
+  color: $color-gray;
+
+  @media #{$tablet} {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}

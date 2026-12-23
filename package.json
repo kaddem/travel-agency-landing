@@ -1,0 +1,52 @@
+{
+  "name": "template-kaddem",
+  "version": "0.1.0",
+  "description": "Сборка для создания статических web-сайтов",
+  "main": "index.js",
+  "scripts": {
+    "dev": "gulp dev",
+    "plugins": "gulp plugins",
+    "svg": "gulp svg",
+    "images": "gulp images",
+    "fonts": "gulp fonts",
+    "clean": "gulp clean",
+    "build": "gulp build",
+    "favicons": "gulp favicons",
+    "eslint": "eslint -c .eslintrc src/js/**/*.js",
+    "lint": "npm run eslint"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "config": {
+    "ghooks": {
+      "pre-commit": "npm run lint"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaddem/template-kaddem.git"
+  },
+  "author": "Kirill Demidov <kademidov@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kaddem/template-kaddem/issues"
+  },
+  "homepage": "https://github.com/kaddem/template-kaddem#readme",
+  "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "del": "^9.0.1",
+    "eslint": "^8.57.1",
+    "gulp": "^5.0.1",
+    "gulp-file-include": "^2.3.0",
+    "gulp-notify": "^5.0.0",
+    "gulp-postcss": "^10.0.0",
+    "gulp-sass": "^6.0.1",
+    "gulp-sourcemaps": "^3.0.0",
+    "gulp-svgo": "^3.0.1",
+    "gulp-webp": "^5.1.0",
+    "postcss": "^8.5.35",
+    "postcss-sort-media-queries": "^6.7.2",
+    "sass": "^1.109.0"
+  }
+}

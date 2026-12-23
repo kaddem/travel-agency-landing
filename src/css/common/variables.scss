@@ -1,0 +1,42 @@
+// Colors
+$color-red: #FF0017;
+$color-green: #38939B;
+$color-black: #212121;
+$color-gray: #868686;
+$color-dark-gray: #666666;
+$color-light-gray: #BFC2C4;
+
+// content
+$inner-width: 1278px;  //НЕ ЗАБЫТЬ ПОМЕНЯТЬ на новый актуальный inner ( inner - 1280px + 30px*2 = 1340px )
+
+// breakpoints
+$mob-width: 320px;
+$mob-modern-width: 360px;
+$tablet-width: 670px;
+$tablet-big-width: 960px;
+$desktop-width: 1280px;
+$desktop-medium-width: 1440px;
+$desktop-big-width: 1920px;
+
+$mob-max: $mob-modern-width - 1px;
+$mob-modern-max: $tablet-width - 1px;
+$tablet-max: $tablet-big-width - 1px;
+$tablet-big-max: $desktop-width - 1px;
+$desktop-max: $desktop-medium-width - 1px;
+$desktop-medium-max: $desktop-big-width - 1px;
+
+$mob-modern: "(min-width:#{$mob-modern-width})";
+$tablet: "(min-width:#{$tablet-width})";
+$tablet-big: "(min-width:#{$tablet-big-width})";
+$desktop: "(min-width:#{$desktop-width})";
+$desktop-medium: "(min-width:#{$desktop-medium-width})";
+$desktop-big: "(min-width:#{$desktop-big-width})";
+
+
+// indents
+$gap: 30px;
+$gap-half: calc($gap / 2);
+
+// fonts
+$font: 'Roboto', sans-serif;
+$font-title: 'Roboto', sans-serif;
